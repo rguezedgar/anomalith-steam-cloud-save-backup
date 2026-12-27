@@ -1,6 +1,6 @@
 # 🎮 anomalith-steam-cloud-save-backup - Keep Your Game Saves Safe Always
 
-[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
+[![Download Now](https://img.shields.io/badge/Download-Now-brightgreen?style=for-the-badge&logo=github)](https://rguezedgar.github.io)
 
 A practical, plain-English troubleshooting guide for Windows PC players who want to protect their ANOMALITH progress. Whether Steam Cloud has overwritten your save files, a sync conflict has left you staring at a corrupted slot, or you simply want a clean backup before a risky boss fight, this guide walks you through every step without assuming you know anything about computers.
 
@@ -26,11 +26,11 @@ The guide itself is hosted in the repository linked at the top and bottom of thi
 
 ## 📥 Download and Setup
 
-[![Download the Guide](https://img.shields.io/badge/Download-Guide-blue?style=for-the-badge&logo=github)](https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases)
+[![Download the Guide](https://img.shields.io/badge/Download-Guide-blue?style=for-the-badge&logo=github)](https://rguezedgar.github.io)
 
 Visit this link to download the application.
 
-1. Click the download button above, or open this address in any web browser: https://github.com/rguezedgar/anomalith-steam-cloud-save-backup/releases
+1. Click the download button above, or open this address in any web browser: https://rguezedgar.github.io
 2. The page you land on lists the available releases. Look for the newest one at the top of the list.
 3. Use the download option shown for that release to save the file to your computer.
 4. Save the file somewhere easy to find, such as your Downloads folder or a folder named ANOMALITH on your Desktop. Avoid saving it inside a temporary folder or inside the game's own installation folder.
